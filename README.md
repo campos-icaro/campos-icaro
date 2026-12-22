@@ -18,5 +18,10 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/ferramentas-celular.svg">
-  <img src="assets/ferramentas.svg" width="100%" alt="Ferramentas. Engenharia: PySpark, Databricks, S3, Glue, Redshift, Athena, Airflow e dbt. Análise: Power BI, DAX, Linguagem M, Excel, Tableau, Looker e Grafana. Ciência: Pandas, estatística, Whisper e LLMs. Em todas: SQL e Python, com PostgreSQL, SQL Server, MySQL e BigQuery.">
+  <img src="assets/ferramentas.svg" width="100%" alt="Tecnologias. Linguagens: Python, SQL, DAX e Linguagem M. Engenharia: PySpark, Databricks, S3, Glue, Redshift, Athena, Airflow, dbt e FastAPI. Análise: Power BI, Excel, Tableau, Looker e Grafana. Ciência e IA: Pandas, estatística, Whisper, LLMs e Gemini. Bancos: PostgreSQL, SQL Server, MySQL e BigQuery.">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/atividade-celular.svg">
+  <img src="assets/atividade.svg" width="100%" alt="Atividade no GitHub de 1º de novembro a 21 de dezembro de 2026, contando os repositórios privados: 51 contribuições, 21 dias com atividade e 7 contribuições no dia mais intenso.">
 </picture>
