@@ -3,7 +3,7 @@
   <img src="assets/topo.svg" width="100%" alt="Icaro Campos, analista de dados sênior. Engenharia, análise e ciência de dados em Curitiba, PR. Ao fundo, um relevo de pontos em movimento. Levo o dado do sistema de origem até a mesa de quem decide: ingestão, modelagem, qualidade, indicador e painel. Fiz isso na Concentrix, para a diretoria, e no Sebrae, com dados de políticas públicas e de pequenas empresas.">
 </picture>
 
-<a href="https://www.linkedin.com/in/icaro-campos-930a3a373"><img src="assets/botao-linkedin.svg" height="44" alt="Ver LinkedIn"></a>
+<a href="https://www.linkedin.com/in/icaro-campos"><img src="assets/botao-linkedin.svg" height="44" alt="Ver LinkedIn"></a>
 <a href="mailto:campos.icaro@outlook.com.br"><img src="assets/botao-email.svg" height="44" alt="Enviar e-mail"></a>
 
 <picture>
